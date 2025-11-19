@@ -1,0 +1,41 @@
+{
+  "name": "simplevault-hardhat",
+  "version": "1.0.0",
+  "description": "SimpleVault smart contract with Hardhat development environment",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:gas": "cross-env REPORT_GAS=true hardhat test",
+    "test:coverage": "hardhat coverage",
+    "deploy:testnet": "hardhat run scripts/deploy.js --network hedera_testnet",
+    "transfer:ownership": "hardhat run scripts/transferOwnership.js --network hedera_testnet",
+    "node": "hardhat node",
+    "clean": "hardhat clean",
+    "lint": "eslint .",
+    "format": "prettier --write '**/*.{js,json,md,sol}'"
+  },
+  "keywords": [
+    "solidity",
+    "hardhat",
+    "smart-contracts",
+    "hedera"
+  ],
+  "author": "Smart Contract Engineer - Khanh Nguyen",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.0",
+    "@nomicfoundation/hardhat-network-helpers": "^1.0.0",
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.0.0",
+    "chai": "^4.3.10",
+    "cross-env": "^7.0.3",
+    "ethers": "^6.9.0",
+    "hardhat": "^2.19.0",
+    "hardhat-gas-reporter": "^1.0.10",
+    "solidity-coverage": "^0.8.5"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  }
+}
