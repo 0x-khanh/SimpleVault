@@ -18,7 +18,12 @@ Fixed and audited SimpleVault smart contract for Hedera EVM testnet.
 │   └── transferOwnership.js     # Ownership transfer script
 ├── hardhat.config.js            # Hardhat configuration
 ├── package.json                 # Node.js dependencies
-├── AUDIT_REPORT.md              # Security audit report
+├── docs/                        # Documentation
+│   ├── AUDIT_REPORT.md          # Security audit report
+│   ├── SECURITY.md              # Security considerations
+│   ├── GAS_OPTIMIZATION.md      # Gas analysis
+│   ├── PROJECT_SUMMARY.md       # Project overview
+│   └── FEEDBACK_ANSWERS_01.md   # Code review Q&A
 └── README.md                    # This file
 ```
 
@@ -67,7 +72,11 @@ npm run transfer:ownership
 
 ## Security
 
-See [AUDIT_REPORT.md](./AUDIT_REPORT.md) for vulnerabilities and fixes. Additional docs: [SECURITY.md](./SECURITY.md), [GAS_OPTIMIZATION.md](./GAS_OPTIMIZATION.md).
+See [AUDIT_REPORT.md](./docs/AUDIT_REPORT.md) for vulnerabilities and fixes. Additional documentation:
+- [SECURITY.md](./docs/SECURITY.md) - Security considerations
+- [GAS_OPTIMIZATION.md](./docs/GAS_OPTIMIZATION.md) - Gas analysis
+- [PROJECT_SUMMARY.md](./docs/PROJECT_SUMMARY.md) - Project overview
+- [FEEDBACK_ANSWERS_01.md](./docs/FEEDBACK_ANSWERS_01.md) - Code review Q&A
 
 Key fixes: replaced `tx.origin` with `msg.sender`, added reentrancy protection, input validation.
 
